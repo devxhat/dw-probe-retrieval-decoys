@@ -1,0 +1,10 @@
+[project]
+name = "fluxengine"
+version = "1.4.0"
+description = "FluxEngine: Real-time event processing and routing"
+requires-python = ">=3.11"
+dependencies = ["asyncio-extras>=1.0"]
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
